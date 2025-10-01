@@ -1,0 +1,11 @@
+flutter_native_splash:
+  color: "#202020"
+  image: assets/sp.png
+  android: true
+  ios: true
+  branding: assets/brand.png
+
+  android_12:
+    image: assets/sp.png
+    color: "#202020"
+    branding: assets/brand.png
